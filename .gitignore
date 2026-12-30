@@ -1,0 +1,15 @@
+# Données personnelles et journaux
+**/donnees.json
+**/Sauvegardes/
+**/demarrage.log
+**/preferences.json
+**/preferences-theme.json
+*.lock
+# Binaires de distribution
+*.exe
+*.zip
+# Fichiers temporaires
+__pycache__/
+*.tmp
+.env
+.env.*
